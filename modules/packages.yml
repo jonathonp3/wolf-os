@@ -26,6 +26,12 @@ install:
     - fuse-libs
     - openssl3-libs
     
+    # Build
+    - gtk4-devel
+    - libadwaita-devel 
+    - cargo 
+    - rust
+    
     # Codecs rpmfusion 
     - ffmpeg
     - gstreamer1-plugins-ugly
