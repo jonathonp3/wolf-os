@@ -11,6 +11,7 @@ install:
     - gh
     - gparted
     - pluma
+    - tailscale
     - vim-enhanced
     
     # 
