@@ -27,6 +27,7 @@ install:
     - fuse-libs
     - openssl3-libs
     - gtksourceview5-devel
+    - libspelling-devel
     
     # Build
     - gtk4-devel
