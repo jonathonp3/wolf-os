@@ -28,6 +28,8 @@ install:
     - openssl3-libs
     - gtksourceview5-devel
     - libspelling-devel
+    - nvtop 
+    - radeontop
     
     # Build
     - gtk4-devel
