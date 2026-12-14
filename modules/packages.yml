@@ -3,64 +3,84 @@ type: dnf
 
 install:
   packages:
-    # Containers 
+    # Containers
     - distrobox
-    
+
     # Tools
     - atuin
+    - curl
+    - fd-find
     - gh
+    - git
     - gparted
+    - jq
     - pluma
+    - python3
+    - ripgrep
+    - sqlite
     - tailscale
+    - tree
     - vim-enhanced
-    
-    # 
+
+    # Media
     - vlc
     - yt-dlp
-    
+
     # Share
     - sshfs
 
-    # LLM container
+    # LLM / GPU diagnostics
     - clinfo
     - fuse
     - fuse-libs
+    - libva-utils
     - openssl3-libs
-    - gtksourceview5-devel
-    - libspelling-devel
-    - nvtop 
+    - nvtop
     - radeontop
-    
-    # Build
+    - vulkan-tools
+
+    # Build toolchain
+    - alsa-lib-devel
+    - cargo
+    - clippy
+    - cmake
+    - gcc
+    - gcc-c++
     - gtk4-devel
-    - libadwaita-devel 
-    - cargo 
+    - gtksourceview5-devel
+    - libadwaita-devel
+    - libspelling-devel
+    - make
+    - openssl-devel
+    - pkgconf-pkg-config
     - rust
-    
-    # Codecs rpmfusion 
+    - rustfmt
+    - sqlite-devel
+
+    # Codecs rpmfusion
     - ffmpeg
     - gstreamer1-plugins-ugly
     - gstreamer1-libav
     - HandBrake-gui
     - mpv
-    
+
     # Mesa
     - mesa-va-drivers-freeworld
     - mesa-vulkan-drivers-freeworld
-    
+
     # Image
     - libwebp-tools
     - libjxl-utils
-    
+
     # PIA VPN
     - sirius-os-pia-installer
-    
-    # LL<
+
+    # LLM
     - sirius-os-deepseek-harness
 
     # Virtualisation stack
     - sirius-os-virtualization
-    
+
     # Docker
     - docker-ce
     - docker-ce-cli
