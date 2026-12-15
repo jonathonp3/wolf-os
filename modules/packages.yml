@@ -56,6 +56,13 @@ install:
     - rust
     - rustfmt
     - sqlite-devel
+    
+    - gstreamer1-devel 
+    - gstreamer1-plugins-base-devel
+    - gstreamer1-plugins-bad-free gstreamer1-plugins-good
+    - gstreamer1-plugin-gtk4 
+    - gtk4-devel 
+    - libadwaita-devel
 
     # Codecs rpmfusion
     - ffmpeg
