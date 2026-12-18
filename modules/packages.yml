@@ -23,7 +23,6 @@ install:
     - vim-enhanced
 
     # Media
-    - vlc
     - yt-dlp
 
     # Share
