@@ -1,0 +1,425 @@
+/* Mocha Blue GTK4/libadwaita Theme */
+@define-color base #1e1e2e;
+@define-color mantle #181825;
+@define-color crust #11111b;
+@define-color surface #313244;
+@define-color overlay #45475a;
+@define-color text #cdd6f4;
+@define-color subtle_text #a6adc8;
+@define-color blue #89b4fa;
+@define-color lavender #b4befe;
+@define-color green #a6e3a1;
+@define-color yellow #f9e2af;
+@define-color red #f38ba8;
+
+@define-color accent_color @blue;
+@define-color accent_bg_color @blue;
+@define-color accent_fg_color @crust;
+@define-color window_bg_color @base;
+@define-color window_fg_color @text;
+@define-color headerbar_bg_color @mantle;
+@define-color headerbar_fg_color @text;
+@define-color headerbar_border_color @surface;
+@define-color headerbar_backdrop_color @crust;
+@define-color headerbar_shade_color @surface;
+@define-color sidebar_bg_color @mantle;
+@define-color sidebar_fg_color @text;
+@define-color secondary_bg_color @surface;
+@define-color secondary_fg_color @text;
+@define-color card_bg_color @surface;
+@define-color card_fg_color @text;
+@define-color popover_bg_color @mantle;
+@define-color popover_fg_color @text;
+@define-color view_bg_color @base;
+@define-color view_fg_color @text;
+@define-color dialog_bg_color @mantle;
+@define-color dialog_fg_color @text;
+@define-color thumbnail_bg_color @surface;
+@define-color thumbnail_fg_color @text;
+@define-color text_input_color @text;
+@define-color text_input_bg_color @surface;
+@define-color text_input_focus_color @blue;
+@define-color text_input_selection_color @overlay;
+@define-color error_bg_color @red;
+@define-color error_fg_color @crust;
+@define-color success_bg_color @green;
+@define-color success_fg_color @crust;
+@define-color warning_bg_color @yellow;
+@define-color warning_fg_color @crust;
+
+/* Base window */
+window, .background {
+  background-color: @base;
+  color: @text;
+}
+
+/* Headerbar */
+headerbar {
+  background: @headerbar_bg_color;
+  color: @headerbar_fg_color;
+  border-bottom: 1px solid @headerbar_border_color;
+  min-height: 46px;
+  padding: 0 8px;
+  box-shadow: none;
+}
+headerbar:backdrop {
+  background: @headerbar_backdrop_color;
+  color: alpha(@text, 0.6);
+}
+headerbar .title {
+  font-weight: 600;
+}
+headerbar button {
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 10px;
+  color: @text;
+}
+headerbar button:hover {
+  background: alpha(@overlay, 0.5);
+}
+headerbar button:active, headerbar button:checked {
+  background: alpha(@blue, 0.25);
+  color: @blue;
+}
+
+/* Sidebar */
+.sidebar {
+  background: @sidebar_bg_color;
+  color: @sidebar_fg_color;
+  border-right: 1px solid @surface;
+}
+.sidebar row {
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin: 2px 4px;
+}
+.sidebar row:selected {
+  background: alpha(@blue, 0.2);
+  color: @blue;
+}
+.sidebar row:hover:not(:selected) {
+  background: alpha(@overlay, 0.3);
+}
+
+/* Lists */
+list, list row {
+  background: transparent;
+  color: @text;
+}
+list row:selected {
+  background: alpha(@blue, 0.2);
+  color: @text;
+}
+list row:hover:not(:selected) {
+  background: alpha(@overlay, 0.2);
+}
+
+/* Buttons */
+button {
+  background: @surface;
+  color: @text;
+  border: 1px solid alpha(@overlay, 0.5);
+  border-radius: 8px;
+  padding: 8px 16px;
+  min-height: 32px;
+  transition: background 150ms ease;
+}
+button:hover {
+  background: alpha(@overlay, 0.6);
+  border-color: @overlay;
+}
+button:active {
+  background: alpha(@blue, 0.3);
+  border-color: @blue;
+}
+button:checked {
+  background: @blue;
+  color: @crust;
+  border-color: @blue;
+}
+button:disabled {
+  opacity: 0.5;
+}
+button.suggested-action {
+  background: @blue;
+  color: @crust;
+  border-color: @blue;
+}
+button.suggested-action:hover {
+  background: @lavender;
+  border-color: @lavender;
+}
+button.destructive-action {
+  background: @red;
+  color: @crust;
+  border-color: @red;
+}
+button.destructive-action:hover {
+  background: alpha(@red, 0.8);
+}
+
+/* Entries */
+entry {
+  background: @surface;
+  color: @text;
+  border: 1px solid alpha(@overlay, 0.5);
+  border-radius: 8px;
+  padding: 8px 12px;
+  min-height: 32px;
+  caret-color: @blue;
+}
+entry > text > selection,
+textview > text > selection {
+  background-color: @overlay;
+  color: @text;
+}
+entry:focus {
+  border-color: @blue;
+  box-shadow: 0 0 0 2px alpha(@blue, 0.2);
+}
+entry:disabled {
+  opacity: 0.5;
+}
+entry image {
+  color: @subtle_text;
+}
+
+/* Popovers */
+popover.background {
+  background: @popover_bg_color;
+  color: @popover_fg_color;
+  border: 1px solid @surface;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.4);
+}
+popover contents {
+  padding: 12px;
+}
+popover button {
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 12px;
+}
+popover button:hover {
+  background: alpha(@overlay, 0.4);
+}
+
+/* Menus */
+menu, .menu {
+  background: @mantle;
+  color: @text;
+  border: 1px solid @surface;
+  border-radius: 8px;
+  padding: 4px 0;
+}
+menuitem {
+  padding: 8px 16px;
+  border-radius: 6px;
+  margin: 2px 4px;
+}
+menuitem:hover {
+  background: alpha(@blue, 0.2);
+  color: @blue;
+}
+menuitem:disabled {
+  opacity: 0.5;
+}
+menuitem accelerator {
+  color: @subtle_text;
+}
+
+/* Cards */
+card {
+  background: @card_bg_color;
+  color: @card_fg_color;
+  border: 1px solid alpha(@overlay, 0.3);
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+card:hover {
+  border-color: alpha(@blue, 0.4);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+/* Scales */
+scale > trough {
+  background: @surface;
+  border: none;
+  border-radius: 12px;
+  min-height: 8px;
+}
+scale > trough > highlight {
+  background: @blue;
+  border: none;
+  border-radius: 12px;
+}
+scale > trough > slider {
+  background: @text;
+  background-image: none;
+  border: 2px solid @surface;
+  border-radius: 50%;
+  min-width: 18px;
+  min-height: 18px;
+  box-shadow: none;
+}
+
+/* Switches */
+switch {
+  background: @surface;
+  border: 1px solid alpha(@overlay, 0.5);
+  border-radius: 14px;
+  min-width: 48px;
+  min-height: 24px;
+}
+switch:checked {
+  background: @blue;
+  border-color: @blue;
+}
+switch > slider {
+  background: @text;
+  background-image: none;
+  border: none;
+  border-radius: 50%;
+  min-width: 18px;
+  min-height: 18px;
+  margin: 3px;
+  box-shadow: none;
+}
+
+/* Checkboxes */
+check {
+  background: @surface;
+  border: 1px solid alpha(@overlay, 0.5);
+  border-radius: 6px;
+  min-width: 18px;
+  min-height: 18px;
+}
+check:checked {
+  background: @blue;
+  border-color: @blue;
+  color: @crust;
+}
+check:indeterminate {
+  background: @blue;
+  border-color: @blue;
+}
+check:disabled {
+  opacity: 0.5;
+}
+
+/* Scrollbars */
+scrollbar {
+  background: transparent;
+}
+scrollbar slider {
+  background: alpha(@overlay, 0.6);
+  border-radius: 10px;
+  min-width: 6px;
+  min-height: 30px;
+}
+scrollbar slider:hover {
+  background: @overlay;
+}
+scrollbar slider:active {
+  background: @blue;
+}
+
+/* Tooltips */
+tooltip.background {
+  background: @crust;
+  color: @text;
+  border: 1px solid @surface;
+  border-radius: 8px;
+  padding: 8px 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+/* Progress bars */
+progressbar.horizontal > trough {
+  background: @surface;
+  border: none;
+  border-radius: 8px;
+  min-height: 8px;
+}
+progressbar.horizontal > trough > progress {
+  background-color: @blue;
+  background-image: none;
+  border: none;
+  border-radius: 8px;
+  min-height: 8px;
+}
+progressbar progress:disabled {
+  opacity: 0.5;
+}
+
+/* Selection */
+selection {
+  background: alpha(@blue, 0.3);
+  color: @text;
+}
+
+/* Focus rings */
+*:focus-visible {
+  outline: 2px solid @blue;
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* Spinbuttons */
+spinbutton {
+  background: @surface;
+  border: 1px solid alpha(@overlay, 0.5);
+  border-radius: 8px;
+  color: @text;
+}
+spinbutton:focus {
+  border-color: @blue;
+}
+spinbutton button {
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  color: @subtle_text;
+}
+spinbutton button:hover {
+  background: alpha(@overlay, 0.4);
+  color: @text;
+}
+
+/* Text view */
+textview, textview text {
+  background: @base;
+  color: @text;
+}
+
+/* Dialogs */
+dialog, dialog > .dialog-action-box {
+  background: @dialog_bg_color;
+  color: @dialog_fg_color;
+}
+dialog:backdrop {
+  background: alpha(@crust, 0.9);
+}
+
+/* Paned */
+paned > separator {
+  background: @surface;
+  min-width: 1px;
+  min-height: 1px;
+}
+
+/* Frames */
+frame > border {
+  border: 1px solid @surface;
+  border-radius: 8px;
+}
+
+/* Actionbar / revealer */
+actionbar {
+  background: @mantle;
+  border-top: 1px solid @surface;
+  padding: 8px;
+}

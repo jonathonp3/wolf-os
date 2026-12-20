@@ -15,6 +15,7 @@ mkdir -p /usr/lib/systemd/system/multi-user.target.wants
 ln -sf ../wolf-os-provision.service \
     /usr/lib/systemd/system/multi-user.target.wants/wolf-os-provision.service
 
+# Recompile schemas so the Mocha Blue gtk-theme default is active.
+glib-compile-schemas /usr/share/glib-2.0/schemas
 
 echo "✅ Wolf-OS Custom Assembly Complete! Ready for Deployment."
-

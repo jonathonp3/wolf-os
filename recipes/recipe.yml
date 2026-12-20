@@ -64,6 +64,13 @@ modules:
       # Prvisioning script which runs at first boot
       - source: usr/libexec/wolf-os-provision.sh
         destination: /usr/libexec/wolf-os-provision.sh
+
+      # --- Theme ---
+      # Mocha Blue GTK4 theme and system default theme override
+      - source: usr/share/themes/mocha-blue/gtk-4.0/gtk.css
+        destination: /usr/share/themes/mocha-blue/gtk-4.0/gtk.css
+      - source: usr/share/glib-2.0/schemas/99-wolf-os-theme.gschema.override
+        destination: /usr/share/glib-2.0/schemas/99-wolf-os-theme.gschema.override
         
   # 8. Install backgrounds
   - from-file: ../modules/backgrounds.yml
