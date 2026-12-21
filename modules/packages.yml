@@ -51,6 +51,7 @@ install:
     - libspelling-devel
     - make
     - openssl-devel
+    - patch
     - pkgconf-pkg-config
     - rust
     - rustfmt
@@ -64,7 +65,6 @@ install:
     - gstreamer1-plugin-libav
     - gstreamer1-plugin-dav1d
     - gstreamer1-plugin-openh264
-    - gstreamer1-vaapi
     - pipewire-gstreamer
     - gtk4-devel 
     - libadwaita-devel
