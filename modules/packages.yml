@@ -17,6 +17,7 @@ install:
     - pluma
     - python3
     - ripgrep
+    - sirius-os-software
     - sqlite
     - tailscale
     - tree
