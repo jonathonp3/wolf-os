@@ -1,6 +1,12 @@
+<p align="center">
+  <img src="branding/wolf-359-icon.png" alt="Wolf-359" width="180">
+</p>
+
 # Wolf-OS
 
-Wolf-OS is my personal OS image built from Fedora Silverblue with a full virtualization stack, including Docker.
+Wolf-OS is my personal OS image built from Fedora Silverblue with a full
+virtualization stack, including Docker. The workstation codename is
+**Wolf-359**, a Star Trek reference to the Battle of Wolf 359.
 
 ---
 
@@ -115,4 +121,3 @@ sudo rpm-ostree rebase \
 
 
 Note: Fedora has moved Silverblue to be delivered as a container (OCI) image, which is pulled via ostree-unverified-registry: rather than the legacy fedora: OSTree remote.
-

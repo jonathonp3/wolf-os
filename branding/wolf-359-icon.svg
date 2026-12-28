@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <metadata>
+    Wolf-359 icon concept. Wolf silhouette derived from CC0 artwork at
+    https://svgsilh.com/image/37089.html (source image 37089). All other
+    artwork is original. LCARS-inspired arcs are a stylistic nod, not an
+    official Star Trek mark.
+  </metadata>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#030712"/>
+      <stop offset="0.48" stop-color="#07182D"/>
+      <stop offset="1" stop-color="#0E2A4D"/>
+    </linearGradient>
+    <radialGradient id="spaceGlow" cx="0.55" cy="0.48" r="0.62">
+      <stop offset="0" stop-color="#1D4ED8" stop-opacity="0.34"/>
+      <stop offset="0.55" stop-color="#0B2B52" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#030712" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="starGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFD7A8" stop-opacity="0.95"/>
+      <stop offset="0.32" stop-color="#FB923C" stop-opacity="0.62"/>
+      <stop offset="0.72" stop-color="#DC2626" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#7F1D1D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="star" cx="0.38" cy="0.35" r="0.65">
+      <stop offset="0" stop-color="#FFF7D6"/>
+      <stop offset="0.38" stop-color="#FDBA74"/>
+      <stop offset="0.75" stop-color="#F97316"/>
+      <stop offset="1" stop-color="#9A3412"/>
+    </radialGradient>
+    <radialGradient id="cubeGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#4ADE80" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#052E16" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wolfSteel" x1="0" y1="0" x2="0.75" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.5" stop-color="#DCE7F4"/>
+      <stop offset="1" stop-color="#9AAFC6"/>
+    </linearGradient>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1024" height="1024" rx="210" fill="url(#bg)"/>
+  <rect width="1024" height="1024" rx="210" fill="url(#spaceGlow)"/>
+  <g><circle cx="165" cy="577" r="2.8" fill="#FCA5A5" opacity="0.85"/>
+<circle cx="647" cy="362" r="2.8" fill="#F8FAFC" opacity="0.35"/>
+<circle cx="762" cy="890" r="1.4" fill="#F8FAFC" opacity="0.45"/>
+<circle cx="876" cy="708" r="4.2" fill="#FCA5A5" opacity="0.35"/>
+<circle cx="220" cy="119" r="3.4" fill="#BFDBFE" opacity="0.85"/>
+<circle cx="457" cy="307" r="1.8" fill="#FCA5A5" opacity="0.85"/>
+<circle cx="452" cy="762" r="1.4" fill="#F8FAFC" opacity="0.7"/>
+<circle cx="601" cy="275" r="2.2" fill="#F8FAFC" opacity="0.35"/>
+<circle cx="396" cy="746" r="1.4" fill="#F8FAFC" opacity="0.85"/>
+<circle cx="343" cy="192" r="4.2" fill="#F8FAFC" opacity="0.7"/>
+<circle cx="253" cy="557" r="2.2" fill="#FDE68A" opacity="0.7"/>
+<circle cx="701" cy="712" r="2.2" fill="#FCA5A5" opacity="0.35"/>
+<circle cx="566" cy="425" r="2.2" fill="#F8FAFC" opacity="0.7"/>
+<circle cx="173" cy="275" r="1.4" fill="#FDE68A" opacity="0.55"/>
+<circle cx="390" cy="527" r="3.4" fill="#F8FAFC" opacity="0.85"/>
+<circle cx="703" cy="813" r="3.4" fill="#F8FAFC" opacity="0.7"/>
+<circle cx="235" cy="165" r="4.2" fill="#FCA5A5" opacity="0.35"/>
+<circle cx="452" cy="924" r="4.2" fill="#FCA5A5" opacity="0.35"/>
+<circle cx="294" cy="725" r="4.2" fill="#FCA5A5" opacity="0.35"/>
+<circle cx="762" cy="341" r="2.2" fill="#F8FAFC" opacity="0.45"/>
+<circle cx="445" cy="568" r="1.8" fill="#F8FAFC" opacity="0.35"/>
+<circle cx="902" cy="482" r="3.4" fill="#BFDBFE" opacity="0.85"/>
+<circle cx="929" cy="718" r="1.8" fill="#FCA5A5" opacity="0.85"/>
+<circle cx="367" cy="555" r="1.8" fill="#BFDBFE" opacity="0.45"/>
+<circle cx="393" cy="437" r="4.2" fill="#FDE68A" opacity="0.55"/>
+<circle cx="829" cy="747" r="1.4" fill="#FCA5A5" opacity="0.45"/>
+<circle cx="717" cy="535" r="3.4" fill="#F8FAFC" opacity="0.35"/>
+<circle cx="906" cy="804" r="2.2" fill="#F8FAFC" opacity="0.35"/>
+<circle cx="380" cy="759" r="1.8" fill="#F8FAFC" opacity="0.7"/>
+<circle cx="884" cy="878" r="3.4" fill="#BFDBFE" opacity="0.35"/>
+<circle cx="83" cy="517" r="1.8" fill="#FCA5A5" opacity="0.45"/>
+<circle cx="239" cy="649" r="1.4" fill="#FDE68A" opacity="0.45"/>
+<circle cx="849" cy="453" r="2.8" fill="#F8FAFC" opacity="0.85"/>
+<circle cx="138" cy="381" r="3.4" fill="#FCA5A5" opacity="0.7"/>
+<circle cx="111" cy="704" r="2.8" fill="#FCA5A5" opacity="0.85"/>
+<circle cx="565" cy="754" r="1.4" fill="#F8FAFC" opacity="0.7"/>
+<circle cx="186" cy="838" r="2.8" fill="#F8FAFC" opacity="0.55"/>
+<circle cx="588" cy="291" r="3.4" fill="#BFDBFE" opacity="0.55"/>
+<circle cx="952" cy="785" r="2.2" fill="#F8FAFC" opacity="0.35"/>
+<circle cx="116" cy="767" r="2.8" fill="#FDE68A" opacity="0.45"/>
+<circle cx="501" cy="372" r="1.4" fill="#FDE68A" opacity="0.45"/>
+<circle cx="425" cy="944" r="2.2" fill="#BFDBFE" opacity="0.35"/></g>
+  <!-- LCARS-inspired corner arcs -->
+  <path d="M 80 360 V 190 Q 80 80 190 80 H 425" fill="none" stroke="#F59E0B" stroke-width="46" stroke-linecap="round"/>
+  <path d="M 80 424 H 238" fill="none" stroke="#7DD3FC" stroke-width="24" stroke-linecap="round"/>
+  <path d="M 944 644 V 828 Q 944 946 826 946 H 592" fill="none" stroke="#6E94B2" stroke-width="46" stroke-linecap="round"/>
+  <path d="M 922 946 H 758" fill="none" stroke="#E879F9" stroke-width="24" stroke-linecap="round"/>
+  <!-- Wolf 359 red dwarf -->
+  <circle cx="782" cy="260" r="176" fill="url(#starGlow)"/>
+  <circle cx="782" cy="260" r="84" fill="url(#star)"/>
+  <circle cx="760" cy="236" r="24" fill="#FFF7D6" opacity="0.92"/>
+  <path d="M 782 112 L 798 218 L 904 260 L 798 302 L 782 408 L 766 302 L 660 260 L 766 218 Z" fill="#FDBA74" opacity="0.18"/>
+  <!-- Borg cube, a distant nod to the battle -->
+  <circle cx="150" cy="555" r="110" fill="url(#cubeGlow)"/>
+  <g fill="none" stroke="#86EFAC" stroke-width="3.5" stroke-linejoin="round">
+    <polygon points="150,500 198,527 198,584 150,611 102,584 102,527" fill="#0B3B2E" fill-opacity="0.8"/>
+    <polygon points="150,500 198,527 150,556 102,527" fill="#22C55E" fill-opacity="0.8"/>
+    <polygon points="150,556 198,527 198,584 150,611" fill="#15803D" fill-opacity="0.9"/>
+    <path d="M 150 500 V 611 M 102 527 L 198 584 M 198 527 L 102 584"/>
+    <path d="M 126 513 L 174 539 M 126 568 L 174 594 M 126 555 L 174 527 M 126 582 L 174 555" opacity="0.7"/>
+  </g>
+  <!-- Howling wolf silhouette -->
+  <g transform="translate(210 158) scale(0.56)">
+    <g transform="translate(0 1280) scale(0.1 -0.1)" fill="url(#wolfSteel)" stroke="none">
+      <path d="M8933 12786 c-60 -19 -185 -89 -256 -143 -89 -68 -167 -143 -271 -263 -50 -57 -163 -184 -251 -280 -88 -97 -275 -308 -415 -470 -432 -499 -522 -590 -680 -694 -131 -87 -229 -127 -632 -265 -329 -112 -487 -178 -575 -241 -126 -89 -438 -397 -513 -505 -15 -22 -70 -110 -122 -195 -217 -354 -423 -657 -523 -768 -78 -87 -129 -162 -178 -264 -47 -95 -143 -200 -342 -372 -77 -66 -196 -175 -265 -241 -176 -170 -321 -275 -945 -680 -410 -266 -625 -415 -654 -451 -12 -15 -21 -38 -21 -51 0 -131 279 -328 613 -433 73 -23 150 -49 172 -58 48 -21 95 -59 95 -78 0 -29 -59 -131 -141 -244 -179 -247 -229 -338 -270 -486 -29 -104 -23 -191 16 -258 23 -39 27 -55 23 -96 -10 -103 -113 -225 -334 -395 -237 -184 -391 -357 -515 -581 -30 -54 -75 -120 -100 -148 -63 -69 -83 -114 -125 -268 -64 -241 -105 -333 -233 -524 -99 -149 -229 -304 -304 -365 -32 -25 -72 -67 -90 -92 -36 -50 -57 -70 -568 -538 -190 -174 -382 -352 -426 -395 l-81 -79 -6 -135 c-3 -74 -8 -494 -11 -933 l-6 -797 3748 2 3747 3 17 68 c13 50 24 73 45 90 88 69 249 203 315 263 97 88 148 145 193 216 46 73 100 119 323 275 100 71 206 149 236 175 66 57 117 131 117 170 0 25 -3 28 -36 28 -19 0 -33 4 -30 8 2 4 -9 46 -25 92 -83 234 -248 828 -318 1145 -55 252 -63 311 -65 510 -2 149 -8 216 -25 310 -20 103 -22 141 -18 270 6 173 23 252 87 393 62 138 68 185 40 312 -40 181 -30 246 43 290 100 61 430 185 578 216 47 11 83 24 87 32 3 8 -5 34 -17 58 -24 51 -26 98 -6 134 19 33 19 79 0 123 -20 49 -19 126 4 238 11 52 36 209 56 349 44 305 69 430 99 490 54 108 114 426 137 735 12 168 34 249 80 307 53 66 61 106 53 258 -5 104 -2 156 10 227 42 237 124 434 237 570 66 80 152 268 215 473 31 102 61 194 68 206 6 11 81 86 166 166 452 423 544 577 527 883 -8 141 -41 332 -68 395 -22 52 -36 59 -81 40 -201 -84 -379 -139 -523 -160 -106 -16 -209 -42 -330 -84 -137 -46 -176 -52 -198 -29 -9 11 -24 48 -33 83 -21 80 -14 260 16 455 77 500 74 470 74 700 l1 220 -37 135 c-20 74 -48 200 -63 280 -48 255 -129 431 -269 587 -77 85 -148 108 -243 79z"/>
+    </g>
+  </g>
+  <rect x="8" y="8" width="1008" height="1008" rx="202" fill="none" stroke="#60A5FA" stroke-opacity="0.28" stroke-width="6"/>
+</svg>
