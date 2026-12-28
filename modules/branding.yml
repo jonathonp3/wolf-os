@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=https://schema.blue-build.org/module-v1.json
+type: files
+files:
+  # OS identity used by GNOME, Settings, BLS/GRUB and hostnamectl.
+  - source: usr/lib/os-release
+    destination: /usr/lib/os-release
+
+  # Boot splash: use spinner with the Wolf-359 watermark instead of bgrt.
+  - source: usr/share/plymouth/themes/wolfos/watermark.png
+    destination: /usr/share/plymouth/themes/spinner/watermark.png
+  - source: usr/share/plymouth/themes/wolfos
+    destination: /usr/share/plymouth/themes/wolfos
+  - source: etc/plymouth/plymouthd.conf
+    destination: /etc/plymouth/plymouthd.conf
+  - source: usr/share/plymouth/plymouthd.defaults
+    destination: /usr/share/plymouth/plymouthd.defaults
+
+  # GDM login-screen logo.
+  - source: usr/share/pixmaps/wolfos-gdm-logo.png
+    destination: /usr/share/pixmaps/wolfos-gdm-logo.png
+  - source: usr/share/pixmaps/wolfos-gdm-logo.png
+    destination: /usr/share/pixmaps/fedora-gdm-logo.png
+
+  # GNOME Settings > About. gnome-control-center 51 compiles these two paths in;
+  # they are not selected from os-release LOGO.
+  - source: usr/share/pixmaps/fedora_logo_med.png
+    destination: /usr/share/pixmaps/fedora_logo_med.png
+  - source: usr/share/pixmaps/fedora_whitelogo_med.png
+    destination: /usr/share/pixmaps/fedora_whitelogo_med.png
+  # Older fallback paths used by some control-center versions / desktop components.
+  - source: usr/share/pixmaps/fedora-logo.png
+    destination: /usr/share/pixmaps/fedora-logo.png
+  - source: usr/share/pixmaps/system-logo-white.png
+    destination: /usr/share/pixmaps/system-logo-white.png
+  # Give the os-release LOGO=wolfos-logo field a matching asset.
+  - source: usr/share/pixmaps/wolfos-logo.png
+    destination: /usr/share/pixmaps/wolfos-logo.png
+
+  # App icon sizes and the icon-theme Fedora-logo fallback.
+  - source: usr/share/icons/hicolor
+    destination: /usr/share/icons/hicolor
+
+  # Desktop background logo (GNOME Shell background-logo extension), plus the
+  # Settings About overlay and its wrapper.
+  - source: usr/share/wolfos
+    destination: /usr/share/wolfos

@@ -1,0 +1,4 @@
+[org.gnome.shell.extensions.background-logo]
+logo-file='/usr/share/wolfos/background-logo.png'
+logo-file-dark='/usr/share/wolfos/background-logo.png'
+logo-size=8.0

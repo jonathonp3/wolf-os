@@ -18,4 +18,4 @@ ln -sf ../wolf-os-provision.service \
 # Recompile schemas so the Fedora default GTK theme is active.
 glib-compile-schemas /usr/share/glib-2.0/schemas
 
-echo "✅ Wolf-OS Custom Assembly Complete! Ready for Deployment."
+echo "✅ Wolf-359 Custom Assembly Complete! Ready for Deployment."

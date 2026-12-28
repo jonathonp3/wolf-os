@@ -2,11 +2,12 @@
   <img src="branding/wolf-359-icon.png" alt="Wolf-359" width="180">
 </p>
 
-# Wolf-OS
+# Wolf-359
 
-Wolf-OS is my personal OS image built from Fedora Silverblue with a full
-virtualization stack, including Docker. The workstation codename is
-**Wolf-359**, a Star Trek reference to the Battle of Wolf 359.
+Wolf-359 is my personal OS image built from Fedora Silverblue with a full
+virtualization stack, including Docker. The display brand is **Wolf-359**, a
+Star Trek reference to the Battle of Wolf 359. The repository, image, and
+package prefix remain `wolf-os`; the technical os-release ID is `wolfos`.
 
 ---
 
@@ -20,10 +21,12 @@ virtualization stack, including Docker. The workstation codename is
 - Docker
 - Capella terminal, replacing GNOME Terminal and Ptyxis
   (via [`sirius-os-terminal`](https://github.com/jonathonp3/sirius-os-terminal))
+- Wolf-359 identity across os-release, GRUB/BLS, Plymouth, GDM, and GNOME
+  Settings
 
 The virtualization stack and the PIA installer are provided by the
 [Sirius Provisioning Framework](https://github.com/jonathonp3/sirius-provisioning-framework)
-(SPF). Wolf-OS uses SPF packages.
+(SPF). Wolf-359 uses SPF packages.
 
 The PIA installer package contains only provisioning and automation
 scripts. It does not include any Private Internet Access source code or
@@ -39,9 +42,9 @@ See `LICENSE`
 
 ---
 
-## Step 1. Rebase to Wolf-OS (First Hop (Unverified))
+## Step 1. Rebase to Wolf-359 (First Hop (Unverified))
 
-1. Rebase from Fedora Silverblue to the unsigned Wolf-OS image:
+1. Rebase from Fedora Silverblue to the unsigned Wolf-359 image:
 ```bash
 sudo rpm-ostree rebase ostree-unverified-registry:ghcr.io/jonathonp3/wolf-os:latest
 ```
@@ -98,7 +101,7 @@ sudo bluebuild generate-iso --iso-name wolf-os.iso image ghcr.io/jonathonp3/wolf
 
 ## Rebase to unsigned official Silverblue 44
 
-Wolf-OS policy is set to reject everything that isn't signed by the repository key. You will need to reset local policy to allow unsigned images:
+Wolf-359 policy is set to reject everything that isn't signed by the repository key. You will need to reset local policy to allow unsigned images:
 
 1.  To reset local policy:
 ```bash

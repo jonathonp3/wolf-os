@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=https://schema.blue-build.org/module-v1.json
+type: gschema-overrides
+include:
+  - zz1-wolf-359-login.gschema.override
+  - zz2-wolf-359-background.gschema.override
+  - zz3-wolf-359-background-logo.gschema.override
+  - zz4-wolf-359-no-donate.gschema.override

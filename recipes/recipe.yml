@@ -89,11 +89,21 @@ modules:
   # 11. Install backgrounds
   - from-file: ../modules/backgrounds.yml
   
-  # 12. Install backgrounds
+  # 12. Install Homebrew (optional)
   # from-file: ../modules/brew.yml  
 
-  # 13. Run the assembly script
+  # 13. Rebrand identity, boot splash, GDM logo and desktop/Settings assets
+  - from-file: ../modules/branding.yml
+
+  # 14. Apply the login, background, extension-logo and no-donate schema overrides
+  - from-file: ../modules/gschema-branding.yml
+
+  # 15. Run the assembly and Settings overlay scripts
   - type: script
     scripts:
+      - gnome-control-center-overlay.sh
       - setup-wolf-os.sh
+
+  # 16. Build the image initramfs last so it contains the branded Plymouth files
+  - from-file: ../modules/initramfs.yml
       

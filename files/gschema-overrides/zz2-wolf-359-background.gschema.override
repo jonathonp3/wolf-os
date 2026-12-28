@@ -1,0 +1,4 @@
+[org.gnome.desktop.background]
+picture-uri='file:///usr/share/backgrounds/wolf-os/wolf-359-wallpaper.png'
+picture-uri-dark='file:///usr/share/backgrounds/wolf-os/wolf-359-wallpaper.png'
+picture-options='zoom'
