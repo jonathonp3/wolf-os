@@ -5,3 +5,4 @@ include:
   - zz2-wolf-359-background.gschema.override
   - zz3-wolf-359-background-logo.gschema.override
   - zz4-wolf-359-no-donate.gschema.override
+  - zz5-wolf-359-logout.gschema.override
