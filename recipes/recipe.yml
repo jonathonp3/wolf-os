@@ -21,17 +21,20 @@ modules:
 
   # 5. Remove GNOME Software (replaced by Castor and rpm-ostree)
   - from-file: ../modules/remove-gnome-software.yml
+
+  # 6. Remove GNOME Terminal and Ptyxis (replaced by Capella)
+  - from-file: ../modules/remove-gnome-terminal.yml
   
-  # 6. Remove ffmpeg free codecs
+  # 7. Remove ffmpeg free codecs
   - from-file: ../modules/remove-codecs.yml
   
-  # 7. Enable hardware acceleration for H.264/H.265/VC1 codecs (replaces mesa-va-drivers)
+  # 8. Enable hardware acceleration for H.264/H.265/VC1 codecs (replaces mesa-va-drivers)
   - from-file: ../modules/mesa-freeworld.yml
 
-  # 8. Install the software
+  # 9. Install the software
   - from-file: ../modules/packages.yml
   
-  # 9.
+  # 10.
   - type: files
     files:
       # --- Signing and verification ---
@@ -71,6 +74,11 @@ modules:
       - source: usr/libexec/wolf-os-provision.sh
         destination: /usr/libexec/wolf-os-provision.sh
 
+      # --- Default terminal ---
+      # xdg-terminal-exec prefers Capella for Terminal=true applications.
+      - source: usr/etc/xdg/xdg-terminals.list
+        destination: /etc/xdg/xdg-terminals.list
+
       # --- Theme ---
       # Mocha Blue GTK4 theme (optional) and Fedora default theme override
       - source: usr/share/themes/mocha-blue/gtk-4.0/gtk.css
@@ -78,13 +86,13 @@ modules:
       - source: usr/share/glib-2.0/schemas/99-wolf-os-theme.gschema.override
         destination: /usr/share/glib-2.0/schemas/99-wolf-os-theme.gschema.override
         
-  # 10. Install backgrounds
+  # 11. Install backgrounds
   - from-file: ../modules/backgrounds.yml
   
-  # 11. Install backgrounds
+  # 12. Install backgrounds
   # from-file: ../modules/brew.yml  
 
-  # 12. Run the assembly script
+  # 13. Run the assembly script
   - type: script
     scripts:
       - setup-wolf-os.sh

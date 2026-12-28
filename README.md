@@ -18,6 +18,8 @@ virtualization stack, including Docker. The workstation codename is
 - Private Internet Access VPN client
   (via [`sirius-os-pia-installer`](https://github.com/jonathonp3/sirius-os-pia-installer))
 - Docker
+- Capella terminal, replacing GNOME Terminal and Ptyxis
+  (via [`sirius-os-terminal`](https://github.com/jonathonp3/sirius-os-terminal))
 
 The virtualization stack and the PIA installer are provided by the
 [Sirius Provisioning Framework](https://github.com/jonathonp3/sirius-provisioning-framework)

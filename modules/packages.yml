@@ -23,6 +23,10 @@ install:
     - tree
     - vim-enhanced
 
+    # Terminal
+    - sirius-os-terminal
+    - xdg-terminal-exec
+
     # Media
     - yt-dlp
 
