@@ -72,7 +72,7 @@ modules:
         destination: /usr/libexec/wolf-os-provision.sh
 
       # --- Theme ---
-      # Mocha Blue GTK4 theme and system default theme override
+      # Mocha Blue GTK4 theme (optional) and Fedora default theme override
       - source: usr/share/themes/mocha-blue/gtk-4.0/gtk.css
         destination: /usr/share/themes/mocha-blue/gtk-4.0/gtk.css
       - source: usr/share/glib-2.0/schemas/99-wolf-os-theme.gschema.override
