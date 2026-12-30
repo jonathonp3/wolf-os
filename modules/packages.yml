@@ -6,6 +6,12 @@ install:
     # Containers
     - distrobox
 
+    # Sirius Apps
+    - sirius-os-document-viewer
+    - sirius-os-video
+    - sirius-os-altair
+    - sirius-os-vega
+
     # Tools
     - atuin
     - curl
