@@ -10,6 +10,7 @@ install:
     - sirius-os-altair
     - sirius-os-deepseek-harness
     - sirius-os-document-viewer
+    - sirius-os-photo
     - sirius-os-pia-installer
     - sirius-os-software
     - sirius-os-terminal
