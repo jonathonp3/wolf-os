@@ -8,6 +8,7 @@ install:
 
     # Sirius Apps
     - sirius-os-altair
+    - sirius-os-audio-converter
     - sirius-os-deepseek-harness
     - sirius-os-document-viewer
     - sirius-os-photo
