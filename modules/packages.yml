@@ -7,16 +7,19 @@ install:
     - distrobox
 
     # Sirius Apps
-    # sirius-os-altair
+    - sirius-os-altair
     - sirius-os-audio-converter
     - sirius-os-deepseek-harness
     - sirius-os-document-viewer
+    - sirius-os-file-manager
     - sirius-os-photo
     - sirius-os-pia-installer
     - sirius-os-software
+    - sirius-os-tag-editor
+    - sirius-os-text-editor
     - sirius-os-terminal
     - sirius-os-text-editor
-    # sirius-os-vega
+    - sirius-os-vega
     - sirius-os-video
     - sirius-os-virtualization
 
@@ -76,14 +79,14 @@ install:
     - sqlite-devel
     
     - gstreamer1-devel 
-    - gstreamer1-plugins-base-devel
-    - gstreamer1-plugins-bad-free
-    - gstreamer1-plugins-good
-    - gstreamer1-plugin-gtk4 
-    - gstreamer1-plugin-libav
-    - gstreamer1-plugin-dav1d
-    - gstreamer1-plugin-openh264
-    - pipewire-gstreamer
+    # gstreamer1-plugins-base-devel
+    # gstreamer1-plugins-bad-free
+    # gstreamer1-plugins-good
+    # gstreamer1-plugin-gtk4 
+    # gstreamer1-plugin-libav
+    # gstreamer1-plugin-dav1d
+    # gstreamer1-plugin-openh264
+    # pipewire-gstreamer
     - gtk4-devel 
     - libadwaita-devel
 
