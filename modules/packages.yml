@@ -86,7 +86,7 @@ install:
     - gstreamer1-plugins-base
     - gstreamer1-plugins-bad-free
     - gstreamer1-plugins-good
-    - streamer1-plugin-libav
+    - gstreamer1-plugin-libav
     - gstreamer1-plugin-gtk4
     # Recommends
     - pipewire-gstreamer

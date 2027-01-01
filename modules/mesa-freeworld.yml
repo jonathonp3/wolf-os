@@ -1,11 +1,12 @@
 # yaml-language-server: $schema=https://schema.blue-build.org/module-v1.json
 type: dnf
 install:
+  skip-broken: true
   packages:
     - mesa-va-drivers-freeworld
 replace:
   - from-repo: rpmfusion-free-updates
+    skip-broken: true
     packages:
       - old: mesa-vulkan-drivers
         new: mesa-vulkan-drivers-freeworld
-
