@@ -3,4 +3,9 @@ type: dnf
 install:
   packages:
     - mesa-va-drivers-freeworld
-    - mesa-vulkan-drivers-freeworld
+replace:
+  - from-repo: rpmfusion-free-updates
+    packages:
+      - old: mesa-vulkan-drivers
+        new: mesa-vulkan-drivers-freeworld
+
